@@ -6,7 +6,7 @@ import { CALENDAR, EVENT_GALLERIES, type EventPhoto } from "@/lib/collective/dat
 import { parseSlt } from "@/lib/collective/time";
 
 export const Route = createFileRoute("/special-events")({
-  head: () => ({ meta: [{ title: "Special Events \u2014 The Collective" }] }),
+  head: () => ({ meta: [{ title: "Special Events — The Collective" }] }),
   component: SpecialEventsPage,
 });
 
@@ -32,7 +32,7 @@ function IdleStatus() {
       <p className="font-mono text-xs tracking-[0.32em] text-fg uppercase">Status</p>
       <h2 className="mt-2 font-display text-2xl tracking-[0.1em] text-fg uppercase">Next event incoming</h2>
       <p className="mt-3 max-w-xl font-mono text-sm leading-relaxed text-fg">
-        No posted special right now. Check the calendar for regular club sets, or teleport in \u2014 the floor
+        No posted special right now. Check the calendar for regular club sets, or teleport in — the floor
         is still open.
       </p>
       <div className="mt-5">
@@ -60,7 +60,7 @@ function Graveyard({ now }: { now: number }) {
           />
           <p className="mt-4 font-display text-2xl tracking-[0.08em] text-fg uppercase">The Graveyard</p>
           <p className="mt-1 font-mono text-sm leading-relaxed text-fg">
-            Halloween event \u00b7 October 23rd through Halloween
+            Halloween event · October 23rd through Halloween
           </p>
         </div>
         {open ? null : (
@@ -123,7 +123,7 @@ function Lightbox({
           onStep(-1);
         }}
       >
-        \u2039
+        ‹
       </button>
       <img src={photo.src} alt={photo.alt} className="max-h-[80vh] max-w-full object-contain" />
       <button
@@ -135,7 +135,7 @@ function Lightbox({
           onStep(1);
         }}
       >
-        \u203a
+        ›
       </button>
     </div>
   );
