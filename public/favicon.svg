@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="The Collective">
+  <rect width="32" height="32" fill="#000000"/>
+  <path fill="#00ff88" d="M2 2h10v3H5v7H2V2zm18 0h10v10h-3V5h-7V2zM2 20h3v7h7v3H2V20zm25 0h3v10H20v-3h7v-7z"/>
+  <path fill="#00ff88" d="M16 8l8 8-8 8-8-8z"/>
+  <path fill="#000000" d="M16 12l4 4-4 4-4-4z"/>
+</svg>
