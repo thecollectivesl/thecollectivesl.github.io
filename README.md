@@ -2,6 +2,6 @@
 
 The live website is https://theslcollective.net
 
-The old static pages have been removed from this repository. GitHub Pages now sends that old address on to the live site.
+This repository stores the current site pages: home, clubs, special events, calendar, rentals, games, DJs, hosts, and contact, plus the roster and the Graveyard, Rink, and Skyshrine photo lists.
 
-The page source for the new site is in this repository. Photographs and fonts are not stored here, because this connection cannot save picture files without damaging them. Those files are on the live site.
+Photographs and font files are not stored here. This connection cannot save picture files without damaging them. Those files are on the live site.
